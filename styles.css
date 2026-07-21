@@ -1166,6 +1166,32 @@ section {
   padding-top: 0;
 }
 
+.project-card.extra {
+  display: none;
+}
+
+.project-card.extra.is-visible {
+  display: block;
+}
+
+.projects-more {
+  display: flex;
+  justify-content: center;
+  margin-top: 2.5rem;
+}
+
+.projects-more-btn {
+  cursor: pointer;
+}
+
+.projects-more-btn i {
+  transition: transform 0.3s ease;
+}
+
+.projects-more-btn.is-expanded i {
+  transform: rotate(180deg);
+}
+
 .project-card {
   background: var(--light-bg);
   border: 1px solid var(--border-color);

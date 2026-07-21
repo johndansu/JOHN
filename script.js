@@ -14,6 +14,9 @@ document.addEventListener('DOMContentLoaded', function() {
     
     // Mobile menu
     initMobileMenu();
+
+    // Projects "Show More" toggle
+    initProjectsToggle();
 });
 
 // Navigation functionality
@@ -192,6 +195,32 @@ function showNotification(message, type = 'info') {
             setTimeout(() => notification.remove(), 300);
         }
     }, 5000);
+}
+
+// Projects "Show More" toggle
+function initProjectsToggle() {
+    const btn = document.getElementById('projectsMoreBtn');
+    if (!btn) return;
+
+    const extraCards = document.querySelectorAll('.project-card.extra');
+    if (extraCards.length === 0) {
+        btn.style.display = 'none';
+        return;
+    }
+
+    const label = btn.querySelector('.projects-more-text');
+
+    btn.addEventListener('click', () => {
+        const expanding = !btn.classList.contains('is-expanded');
+
+        extraCards.forEach(card => card.classList.toggle('is-visible', expanding));
+        btn.classList.toggle('is-expanded', expanding);
+        label.textContent = expanding ? 'Show Less' : 'Show More Projects';
+
+        if (expanding) {
+            extraCards[0].scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+    });
 }
 
 // Mobile menu functionality

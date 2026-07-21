@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dansu John Mauyon - Resume</title>
+<style>
+  @page { size: A4; margin: 10mm 12mm; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    color: #1a1a1a;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 10px 14px;
+    line-height: 1.3;
+    background: #fff;
+    font-size: 0.9rem;
+  }
+  header { text-align: center; margin-bottom: 10px; }
+  h1 { font-size: 1.6rem; letter-spacing: 0.03em; margin: 0 0 3px; }
+  .role-title { font-size: 0.95rem; color: #444; margin: 0 0 5px; font-weight: 400; }
+  .contact-line { font-size: 0.78rem; color: #333; }
+  .contact-line span { margin: 0 9px; white-space: nowrap; }
+  section { margin-bottom: 9px; }
+  .section-heading {
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    background: #eeeeee;
+    padding: 3px 9px;
+    margin-bottom: 6px;
+  }
+  .job { display: grid; grid-template-columns: 150px 1fr; gap: 10px; margin-bottom: 6px; }
+  .job-meta { font-size: 0.74rem; color: #555; }
+  .job-meta .dates { font-weight: 600; color: #222; display: block; }
+  .job-body h3 { margin: 0; font-size: 0.9rem; }
+  .job-body .company { font-size: 0.8rem; color: #444; margin: 0 0 1px; }
+  .job-body ul { margin: 1px 0 0; padding-left: 16px; }
+  .job-body li { font-size: 0.8rem; margin-bottom: 0; line-height: 1.25; }
+  .summary-text { font-size: 0.85rem; }
+  .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .skills-col h4 { font-size: 0.8rem; margin: 0 0 4px; }
+  .skills-col h4.stacked { margin-top: 12px; }
+  .proj-link { color: #1a1a1a; }
+  .skills-col ul { margin: 0; padding-left: 15px; }
+  .skills-col li { font-size: 0.8rem; margin-bottom: 0; line-height: 1.3; }
+  .edu-row { display: grid; grid-template-columns: 150px 1fr; gap: 10px; }
+  .edu-row .dates { font-size: 0.76rem; font-weight: 600; color: #222; }
+  .edu-row h3 { margin: 0; font-size: 0.9rem; }
+  .edu-row p { margin: 2px 0 0; font-size: 0.82rem; color: #444; }
+  .cert-text { font-size: 0.82rem; }
+  .cert-list { margin: 0; padding-left: 16px; }
+  .cert-list li { font-size: 0.82rem; margin-bottom: 2px; }
+  .cert-list a { color: #1a1a1a; }
+  footer { text-align: center; font-size: 0.68rem; color: #888; margin-top: 12px; }
+  .job, .skills-grid, .edu-row, .keep-together {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  @media print {
+    body { padding: 0; }
+  }
+</style>
+</head>
+<body>
+
+  <header>
+    <h1>DANSU JOHN MAUYON</h1>
+    <p class="role-title">Software Engineer</p>
+    <p class="contact-line">
+      <span>dansu.jw@gmail.com</span>
+      <span>+234 810 389 2539</span>
+      <span>Lagos, Nigeria</span>
+      <span>github.com/johndansu</span>
+      <span>linkedin.com/in/john-dansu-8090761b9</span>
+    </p>
+  </header>
+
+  <section>
+    <div class="section-heading">Professional Experience</div>
+
+    <div class="job">
+      <div class="job-meta">
+        <span class="dates">2021 &ndash; Present</span>
+        Lagos, Nigeria (Remote)
+      </div>
+      <div class="job-body">
+        <h3>Freelance / Contract Software Engineer</h3>
+        <p class="company">Independent &ndash; Various Clients</p>
+        <ul>
+          <li>Delivered software solutions across 10+ freelance and contract engagements since 2021, each ranging in the low-thousands (USD) in project value.</li>
+          <li>Built and optimized Django-based backend applications implementing authentication and data persistence.</li>
+          <li>Developed and maintained frontend interfaces using React and TypeScript, integrating them with backend APIs.</li>
+          <li>Owned the full development lifecycle from requirements gathering through deployment and maintenance.</li>
+          <li>Refactored existing systems to improve performance, scalability, and maintainability.</li>
+          <li>Collaborated directly with clients, designers, and stakeholders across remote, distributed teams.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="job-meta">
+        <span class="dates">2023 &ndash; 2024</span>
+        Ogun, Nigeria
+      </div>
+      <div class="job-body">
+        <h3>National Youth Service Corps (IT / Networking Support)</h3>
+        <p class="company">Dufil Prima Foods</p>
+        <ul>
+          <li>Supported enterprise network infrastructure maintenance and troubleshooting.</li>
+          <li>Monitored system performance and assisted with security and access controls.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="job-meta">
+        <span class="dates">2022 &ndash; 2023</span>
+        Lagos, Nigeria
+      </div>
+      <div class="job-body">
+        <h3>STEM Instructor</h3>
+        <p class="company">Div-Help School</p>
+        <ul>
+          <li>Delivered Computer Science instruction focused on logical thinking and problem-solving.</li>
+          <li>Installed, configured, and maintained computer systems and applications.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="job-meta">
+        <span class="dates">2021 &ndash; 2022</span>
+      </div>
+      <div class="job-body">
+        <h3>Industrial Attachment &ndash; Software Development</h3>
+        <p class="company">Lagos State Ministry of Science and Technology</p>
+        <ul>
+          <li>Contributed to system development, testing, and troubleshooting activities.</li>
+          <li>Assisted with technical documentation and structured software workflows.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-heading">Selected Projects</div>
+    <div class="job">
+      <div class="job-meta"><a href="https://baseline-prod.vercel.app/" class="proj-link">Live</a> &middot; <a href="https://github.com/johndansu/Baseline" class="proj-link">GitHub</a></div>
+      <div class="job-body">
+        <h3>Baseline &ndash; Release Readiness Gate</h3>
+        <p class="company">Go, CLI, PostgreSQL, Supabase, CI/CD, Sigstore</p>
+        <ul>
+          <li>Built a CLI-first policy engine that turns release rules (secret leaks, CI coverage, rollback plans, deployment hygiene) into deterministic checks enforceable locally, in CI, and via a hosted dashboard.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="job">
+      <div class="job-meta"><a href="https://job-hunter-kappa.vercel.app/" class="proj-link">Live</a> &middot; <a href="https://github.com/johndansu/JobHunter" class="proj-link">GitHub</a></div>
+      <div class="job-body">
+        <h3>JobHunter &ndash; All-in-One Job Search Platform</h3>
+        <p class="company">React, TypeScript, Node.js, Prisma, Puppeteer</p>
+        <ul>
+          <li>Built a full-stack platform aggregating 50+ job boards with AI-powered recommendations, job comparison, and JWT-based auth.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="job">
+      <div class="job-meta"><a href="https://useflint.vercel.app/" class="proj-link">Live</a> &middot; <a href="https://github.com/johndansu/Flint" class="proj-link">GitHub</a></div>
+      <div class="job-body">
+        <h3>Flint &ndash; The Senior Dev That Never Leaves</h3>
+        <p class="company">Node.js, CLI, Anthropic API, VS Code Extension, SQLite</p>
+        <ul>
+          <li>Built a background daemon that watches code and git activity, runs footgun detection across 72 stack-aware patterns, and surfaces observations via CLI and a VS Code/Cursor/Windsurf extension.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="job">
+      <div class="job-meta"><a href="https://dev-os-cli.vercel.app/" class="proj-link">Live</a> &middot; <a href="https://github.com/johndansu/DevOs_Cli" class="proj-link">GitHub</a></div>
+      <div class="job-body">
+        <h3>DevOs &ndash; Developer Operating System CLI</h3>
+        <p class="company">Python, Click, FastAPI, Next.js</p>
+        <ul>
+          <li>Built a CLI unifying project scaffolding, AI-provider integration, time tracking, environment management, and release automation.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="job">
+      <div class="job-meta"><a href="https://docflow-app.vercel.app/" class="proj-link">Live</a> &middot; <a href="https://github.com/johndansu/docflow-app" class="proj-link">GitHub</a></div>
+      <div class="job-body">
+        <h3>DocFlow &ndash; AI-Powered Documentation Workspace</h3>
+        <p class="company">React, TypeScript, Vite, TailwindCSS, Supabase</p>
+        <ul>
+          <li>Built an AI-assisted workspace that generates structured PRDs/specs and visualizes app page connections via an interactive node-based site map.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="job">
+      <div class="job-meta"><a href="https://thinkalchemist.vercel.app/" class="proj-link">Live</a> &middot; <a href="https://github.com/johndansu/thinkalchemist" class="proj-link">GitHub</a></div>
+      <div class="job-body">
+        <h3>Think Alchemist &ndash; Idea Transformation Engine</h3>
+        <p class="company">React, Vite, JavaScript</p>
+        <ul>
+          <li>Built a single-page tool that transforms free-form input into structured outputs (personas, timelines, stress tests) with auth and save/load.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="keep-together">
+    <div class="section-heading">Professional Summary</div>
+    <p class="summary-text">
+      Software Engineer with 3+ years of continuous professional experience designing, developing, and maintaining
+      backend and full-stack applications. Strong background in Python, Django, React, and TypeScript, with hands-on
+      experience working independently, on contracts, and within structured organizations. Experienced in owning
+      features end-to-end and collaborating with distributed teams. Seeking mid-level backend or full-stack
+      roles in remote/global environments.
+    </p>
+  </section>
+
+  <section class="keep-together">
+    <div class="section-heading">Education</div>
+    <div class="edu-row">
+      <div class="dates">2019 &ndash; 2023</div>
+      <div>
+        <h3>Bachelor of Science (B.Sc.) in Computer Science</h3>
+        <p>Caleb University, Imota</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="keep-together">
+    <div class="section-heading">Core Skills</div>
+    <div class="skills-grid">
+      <div class="skills-col">
+        <h4>Programming Languages</h4>
+        <ul>
+          <li>Python (Advanced)</li>
+          <li>JavaScript (ES6+) (Advanced)</li>
+          <li>TypeScript (Intermediate)</li>
+          <li>SQL (Intermediate)</li>
+          <li>Bash / Shell Scripting (Foundational)</li>
+        </ul>
+        <h4 class="stacked">Databases</h4>
+        <ul>
+          <li>PostgreSQL, MySQL, SQLite</li>
+        </ul>
+      </div>
+      <div class="skills-col">
+        <h4>Backend Engineering</h4>
+        <ul>
+          <li>Django, Django ORM</li>
+          <li>RESTful API Design &amp; Integration</li>
+          <li>Authentication &amp; Authorization</li>
+          <li>Background Tasks &amp; Automation</li>
+          <li>Secure Data Handling</li>
+        </ul>
+        <h4 class="stacked">DevOps &amp; Tooling</h4>
+        <ul>
+          <li>Git &amp; Version Control</li>
+          <li>Linux Environments</li>
+          <li>Deployment Support</li>
+          <li>CI/CD Fundamentals</li>
+        </ul>
+      </div>
+      <div class="skills-col">
+        <h4>Frontend Engineering</h4>
+        <ul>
+          <li>React</li>
+          <li>TypeScript with React</li>
+          <li>HTML, CSS</li>
+          <li>Component-based UI Development</li>
+        </ul>
+        <h4 class="stacked">Engineering Practices</h4>
+        <ul>
+          <li>System Design (Foundational-Intermediate)</li>
+          <li>Code Refactoring &amp; Optimization</li>
+          <li>Debugging &amp; Production Support</li>
+          <li>Cross-functional &amp; Remote Collaboration</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="keep-together">
+    <div class="section-heading">Certifications</div>
+    <ul class="cert-list">
+      <li><a href="https://coursera.org/share/70624251cdcb115c558626f2953da1c8">Crash Course on Python</a> &ndash; Google (Coursera)</li>
+      <li><a href="https://coursera.org/share/455a266db0f2ef8feaea1db0b8782225">Using Python to Interact with the Operating System</a> &ndash; Google (Coursera)</li>
+      <li><a href="https://coursera.org/share/3002f7cc94a694d42b9bf6ad38c67805">Introduction to Cloud Computing</a> &ndash; IBM (Coursera)</li>
+      <li><a href="https://coursera.org/share/1671263a2a11fb99ac8c73feda33209b">Operating Systems: Overview, Administration, and Security</a> &ndash; IBM (Coursera)</li>
+    </ul>
+  </section>
+
+  <footer>DANSU JOHN MAUYON &middot; dansu.jw@gmail.com</footer>
+
+</body>
+</html>

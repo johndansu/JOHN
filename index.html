@@ -125,7 +125,7 @@
             <a href="#contact" class="btn btn-secondary">
               <span>Get In Touch</span>
             </a>
-            <a href="DANSU-JOHN-MAUYON-FlowCV-Resume-20260201.pdf" class="btn btn-outline" download>
+            <a href="DANSU-JOHN-MAUYON-Resume.pdf" class="btn btn-outline" download>
               <i class="fas fa-file-download"></i>
               <span>Resume</span>
             </a>
@@ -503,6 +503,15 @@
             </div>
           </div>
           <div class="skill-category">
+            <h3>Mobile</h3>
+            <div class="skill-items">
+              <div class="skill-item">
+                <i class="fas fa-mobile-screen-button"></i>
+                <span>Flutter</span>
+              </div>
+            </div>
+          </div>
+          <div class="skill-category">
             <h3>Architecture & Leadership</h3>
             <div class="skill-items">
               <div class="skill-item">
@@ -545,65 +554,32 @@
         <div class="projects-grid">
           <div class="project-card" data-category="web">
             <div class="project-image">
-              <img src="img/Docflow.png" alt="DocFlow - AI-Powered Documentation Workspace" class="project-img" style="width: 100%; height: 100%; object-fit: fill; background: var(--light-surface);">
+              <img src="img/baseline.png" alt="Baseline - Release Readiness Gate" class="project-img" style="width: 100%; height: 100%; object-fit: fill; background: var(--light-surface);">
               <div class="project-overlay">
                 <div class="project-links">
-                  <a href="https://docflow-app.vercel.app/" target="_blank" class="project-link">
+                  <a href="https://baseline-prod.vercel.app/" target="_blank" rel="noopener" class="project-link">
                     <i class="fas fa-external-link-alt"></i>
                   </a>
-                  <a href="https://github.com/johndansu/docflow-app" target="_blank" class="project-link">
+                  <a href="https://github.com/johndansu/Baseline" target="_blank" rel="noopener" class="project-link">
                     <i class="fab fa-github"></i>
                   </a>
                 </div>
               </div>
             </div>
             <div class="project-content">
-              <h3 class="project-title">DocFlow - AI-Powered Documentation Workspace</h3>
+              <h3 class="project-title">Baseline – Release Readiness Gate</h3>
               <p class="project-description">
-                AI-powered workspace helping solo creators and indie developers generate structured documentation 
-                (PRDs, design prompts, specifications) while visualizing app page connections. Features interactive 
-                node-based site mapping, drag-and-drop functionality, and AI-assisted document generation with 
-                multiple export formats.
+                CLI-first release readiness gate that turns fuzzy ship-or-not rules &mdash; secret leaks, CI coverage,
+                rollback plans, deployment hygiene &mdash; into deterministic checks enforceable locally, in CI, and
+                through a hosted dashboard with audit history and CLI session approval.
               </p>
               <div class="project-tech">
-                <span class="tech-tag">React</span>
-                <span class="tech-tag">TypeScript</span>
-                <span class="tech-tag">TailwindCSS</span>
-                <span class="tech-tag">Vite</span>
-                <span class="tech-tag">AI Integration</span>
-                <span class="tech-tag">Supabase</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="project-card" data-category="web">
-            <div class="project-image">
-              <img src="img/DevOs.png" alt="DevOs - Developer Operating System CLI" class="project-img" style="width: 100%; height: 100%; object-fit: fill; background: var(--light-surface);">
-              <div class="project-overlay">
-                <div class="project-links">
-                  <a href="https://dev-os-cli.vercel.app/" target="_blank" class="project-link">
-                    <i class="fas fa-external-link-alt"></i>
-                  </a>
-                  <a href="https://github.com/johndansu/DevOs_Cli" target="_blank" class="project-link">
-                    <i class="fab fa-github"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div class="project-content">
-              <h3 class="project-title">DevOs – Developer Operating System CLI</h3>
-              <p class="project-description">
-                Comprehensive CLI tool designed to streamline development workflow. Features project management with multiple templates, 
-                AI integration with OpenAI and Groq, automatic time tracking, environment management, release automation, and interactive 
-                productivity dashboard. One command-line interface to manage your entire development workflow.
-              </p>
-              <div class="project-tech">
-                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Go</span>
                 <span class="tech-tag">CLI</span>
-                <span class="tech-tag">AI Integration</span>
-                <span class="tech-tag">FastAPI</span>
-                <span class="tech-tag">Next.js</span>
-                <span class="tech-tag">Click</span>
+                <span class="tech-tag">PostgreSQL</span>
+                <span class="tech-tag">Supabase</span>
+                <span class="tech-tag">CI/CD</span>
+                <span class="tech-tag">Sigstore</span>
               </div>
             </div>
           </div>
@@ -613,10 +589,10 @@
               <img src="img/jobhunter.png" alt="JobHunter - All-in-One Job Search Platform" class="project-img" style="width: 100%; height: 100%; object-fit: fill; background: var(--light-surface);">
               <div class="project-overlay">
                 <div class="project-links">
-                  <a href="https://job-hunter-kappa.vercel.app/" target="_blank" class="project-link">
+                  <a href="https://job-hunter-kappa.vercel.app/" target="_blank" rel="noopener" class="project-link">
                     <i class="fas fa-external-link-alt"></i>
                   </a>
-                  <a href="https://github.com/johndansu/JobHunter" target="_blank" class="project-link">
+                  <a href="https://github.com/johndansu/JobHunter" target="_blank" rel="noopener" class="project-link">
                     <i class="fab fa-github"></i>
                   </a>
                 </div>
@@ -625,8 +601,8 @@
             <div class="project-content">
               <h3 class="project-title">JobHunter - All-in-One Job Search Platform</h3>
               <p class="project-description">
-                Comprehensive job search platform aggregating 50+ job boards including Indeed, LinkedIn, and Glassdoor. 
-                Features AI-powered job recommendations, advanced filtering, job comparison tools, saved searches, 
+                Comprehensive job search platform aggregating 50+ job boards including Indeed, LinkedIn, and Glassdoor.
+                Features AI-powered job recommendations, advanced filtering, job comparison tools, saved searches,
                 and real-time notifications. Full-stack application with authentication, dark mode, and responsive design.
               </p>
               <div class="project-tech">
@@ -642,13 +618,110 @@
 
           <div class="project-card" data-category="web">
             <div class="project-image">
+              <img src="img/flint.png" alt="Flint - The Senior Dev That Never Leaves" class="project-img" style="width: 100%; height: 100%; object-fit: fill; background: var(--light-surface);">
+              <div class="project-overlay">
+                <div class="project-links">
+                  <a href="https://useflint.vercel.app/" target="_blank" rel="noopener" class="project-link">
+                    <i class="fas fa-external-link-alt"></i>
+                  </a>
+                  <a href="https://github.com/johndansu/Flint" target="_blank" rel="noopener" class="project-link">
+                    <i class="fab fa-github"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Flint – The Senior Dev That Never Leaves</h3>
+              <p class="project-description">
+                Background daemon that watches your code, git activity, and dependencies, speaking up only when it
+                has something worth saying. Runs stack-aware footgun detection across 72 patterns before any AI call,
+                supports tripwires on sensitive code paths, and ships as a CLI plus VS Code/Cursor/Windsurf extension
+                &mdash; all data stays local, no telemetry.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">CLI</span>
+                <span class="tech-tag">Anthropic API</span>
+                <span class="tech-tag">VS Code Extension</span>
+                <span class="tech-tag">SQLite</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-category="web">
+            <div class="project-image">
+              <img src="img/DevOs.png" alt="DevOs - Developer Operating System CLI" class="project-img" style="width: 100%; height: 100%; object-fit: fill; background: var(--light-surface);">
+              <div class="project-overlay">
+                <div class="project-links">
+                  <a href="https://dev-os-cli.vercel.app/" target="_blank" rel="noopener" class="project-link">
+                    <i class="fas fa-external-link-alt"></i>
+                  </a>
+                  <a href="https://github.com/johndansu/DevOs_Cli" target="_blank" rel="noopener" class="project-link">
+                    <i class="fab fa-github"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">DevOs – Developer Operating System CLI</h3>
+              <p class="project-description">
+                Comprehensive CLI tool designed to streamline development workflow. Features project management with multiple templates,
+                AI integration with OpenAI and Groq, automatic time tracking, environment management, release automation, and interactive
+                productivity dashboard. One command-line interface to manage your entire development workflow.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">CLI</span>
+                <span class="tech-tag">AI Integration</span>
+                <span class="tech-tag">FastAPI</span>
+                <span class="tech-tag">Next.js</span>
+                <span class="tech-tag">Click</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card extra" data-category="web">
+            <div class="project-image">
+              <img src="img/Docflow.png" alt="DocFlow - AI-Powered Documentation Workspace" class="project-img" style="width: 100%; height: 100%; object-fit: fill; background: var(--light-surface);">
+              <div class="project-overlay">
+                <div class="project-links">
+                  <a href="https://docflow-app.vercel.app/" target="_blank" rel="noopener" class="project-link">
+                    <i class="fas fa-external-link-alt"></i>
+                  </a>
+                  <a href="https://github.com/johndansu/docflow-app" target="_blank" rel="noopener" class="project-link">
+                    <i class="fab fa-github"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">DocFlow - AI-Powered Documentation Workspace</h3>
+              <p class="project-description">
+                AI-powered workspace helping solo creators and indie developers generate structured documentation
+                (PRDs, design prompts, specifications) while visualizing app page connections. Features interactive
+                node-based site mapping, drag-and-drop functionality, and AI-assisted document generation with
+                multiple export formats.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">TailwindCSS</span>
+                <span class="tech-tag">Vite</span>
+                <span class="tech-tag">AI Integration</span>
+                <span class="tech-tag">Supabase</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card extra" data-category="web">
+            <div class="project-image">
               <img src="img/Think-Alchemist.png" alt="Think Alchemist - Idea Transformation Engine" class="project-img" style="width: 100%; height: 100%; object-fit: fill; background: var(--light-surface);">
               <div class="project-overlay">
                 <div class="project-links">
-                  <a href="https://thinkalchemist.vercel.app/" target="_blank" class="project-link">
+                  <a href="https://thinkalchemist.vercel.app/" target="_blank" rel="noopener" class="project-link">
                     <i class="fas fa-external-link-alt"></i>
                   </a>
-                  <a href="https://github.com/johndansu/thinkalchemist" target="_blank" class="project-link">
+                  <a href="https://github.com/johndansu/thinkalchemist" target="_blank" rel="noopener" class="project-link">
                     <i class="fab fa-github"></i>
                   </a>
                 </div>
@@ -657,8 +730,8 @@
             <div class="project-content">
               <h3 class="project-title">Think Alchemist - Idea Transformation Engine</h3>
               <p class="project-description">
-                Single-page idea transformation engine that converts thoughts into structured outputs through multiple alchemy modes. 
-                Features input classification, persona-based transformations, timeline visualization, stress testing, 
+                Single-page idea transformation engine that converts thoughts into structured outputs through multiple alchemy modes.
+                Features input classification, persona-based transformations, timeline visualization, stress testing,
                 and world-building capabilities. Includes user authentication, save/load functionality, and legendary simple UI.
               </p>
               <div class="project-tech">
@@ -672,6 +745,12 @@
             </div>
           </div>
 
+        </div>
+        <div class="projects-more">
+          <button type="button" class="btn btn-outline projects-more-btn" id="projectsMoreBtn">
+            <span class="projects-more-text">Show More Projects</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
         </div>
       </div>
     </section>
