@@ -1166,26 +1166,86 @@ section {
   padding-top: 0;
 }
 
-.project-card.extra {
+/* Only the first 4 project cards show by default, regardless of markup order mistakes */
+.projects-grid .project-card:nth-child(n + 5) {
   display: none;
 }
 
-.project-card.extra.is-visible {
+.projects-grid .project-card:nth-child(n + 5).is-visible {
   display: block;
 }
 
 .projects-more {
   display: flex;
   justify-content: center;
-  margin-top: 2.5rem;
+  margin-top: 3rem;
 }
 
 .projects-more-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+  background: transparent;
+  border: none;
+  padding: 0.5rem 0.25rem;
   cursor: pointer;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.projects-more-line {
+  width: 36px;
+  height: 1px;
+  background: var(--border-color);
+  transition: width 0.3s ease, background-color 0.3s ease;
+}
+
+.projects-more-btn:hover .projects-more-line,
+.projects-more-btn.is-expanded .projects-more-line {
+  width: 60px;
+  background: var(--primary-color);
+}
+
+.projects-more-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 50%;
+  border: 1px solid var(--border-color);
+  background: var(--light-bg);
+  color: var(--text-secondary);
+  font-size: 0.68rem;
+  transition: border-color 0.3s ease, color 0.3s ease, opacity 0.3s ease;
+}
+
+.projects-more-btn.is-expanded .projects-more-count {
+  opacity: 0;
+  width: 0;
+  min-width: 0;
+  padding: 0;
+  border: none;
+  overflow: hidden;
 }
 
 .projects-more-btn i {
-  transition: transform 0.3s ease;
+  font-size: 0.7rem;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.projects-more-btn:hover {
+  color: var(--primary-color);
+}
+
+.projects-more-btn:hover .projects-more-count {
+  border-color: var(--primary-color);
+  color: var(--primary-color);
 }
 
 .projects-more-btn.is-expanded i {

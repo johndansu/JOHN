@@ -202,20 +202,27 @@ function initProjectsToggle() {
     const btn = document.getElementById('projectsMoreBtn');
     if (!btn) return;
 
-    const extraCards = document.querySelectorAll('.project-card.extra');
+    // Only the first VISIBLE_COUNT cards show by default; this must match the
+    // :nth-child(n + 5) rule in styles.css so markup order alone decides what's hidden.
+    const VISIBLE_COUNT = 4;
+    const allCards = Array.from(document.querySelectorAll('.projects-grid .project-card'));
+    const extraCards = allCards.slice(VISIBLE_COUNT);
+
     if (extraCards.length === 0) {
         btn.style.display = 'none';
         return;
     }
 
     const label = btn.querySelector('.projects-more-text');
+    const count = btn.querySelector('.projects-more-count');
+    if (count) count.textContent = `+${extraCards.length}`;
 
     btn.addEventListener('click', () => {
         const expanding = !btn.classList.contains('is-expanded');
 
         extraCards.forEach(card => card.classList.toggle('is-visible', expanding));
         btn.classList.toggle('is-expanded', expanding);
-        label.textContent = expanding ? 'Show Less' : 'Show More Projects';
+        label.textContent = expanding ? 'Show Less' : 'Show More';
 
         if (expanding) {
             extraCards[0].scrollIntoView({ behavior: 'smooth', block: 'nearest' });
