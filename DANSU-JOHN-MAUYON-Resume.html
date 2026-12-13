@@ -68,7 +68,7 @@
 
   <header>
     <h1>DANSU JOHN MAUYON</h1>
-    <p class="role-title">Software Engineer</p>
+    <p class="role-title">Software Engineer &ndash; Full-Stack (Go &middot; TypeScript &middot; Python)</p>
     <p class="contact-line">
       <span>dansu.jw@gmail.com</span>
       <span>+234 810 389 2539</span>
@@ -83,6 +83,24 @@
 
     <div class="job">
       <div class="job-meta">
+        <span class="dates">Aug 2026 &ndash; Present</span>
+        Remote (US client)<br />
+        <a href="https://www.billfixr.com" class="proj-link">billfixr.com</a>
+      </div>
+      <div class="job-body">
+        <h3>Software Engineer (Contract) &ndash; Primary Engineer</h3>
+        <p class="company">BillFixr Solutions, LLC &ndash; AI medical bill review &amp; negotiation</p>
+        <ul>
+          <li>Primary engineer on a US healthtech platform that audits medical bills line by line and negotiates reductions on the patient&rsquo;s behalf; authored ~90% of the codebase (414 of 459 commits) across the web app and AI services.</li>
+          <li>Built the Next.js 16 / React 19 / TypeScript web app on Supabase (Postgres, auth): bill upload, case tracking, Stripe commitment and success-fee billing, Resend transactional email, and PDF document generation.</li>
+          <li>Built Python/FastAPI services for bill ingestion, OCR extraction and case analysis, plus an automation engine running audit rules and a negotiation autopilot (follow-ups, provider replies, settlement, revised bill).</li>
+          <li>Set up CI running TypeScript (Vitest) and Python (pytest, against Postgres) suites with 300+ backend tests, and Docker/Render deployment blueprints for the services.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="job-meta">
         <span class="dates">2021 &ndash; Present</span>
         Lagos, Nigeria (Remote)
       </div>
@@ -91,11 +109,9 @@
         <p class="company">Independent &ndash; Various Clients</p>
         <ul>
           <li>Delivered software solutions across 10+ freelance and contract engagements since 2021, each ranging in the low-thousands (USD) in project value.</li>
-          <li>Built and optimized Django-based backend applications implementing authentication and data persistence.</li>
-          <li>Developed and maintained frontend interfaces using React and TypeScript, integrating them with backend APIs.</li>
-          <li>Owned the full development lifecycle from requirements gathering through deployment and maintenance.</li>
-          <li>Refactored existing systems to improve performance, scalability, and maintainability.</li>
-          <li>Collaborated directly with clients, designers, and stakeholders across remote, distributed teams.</li>
+          <li><strong>Divhelp Accounts</strong> (<a href="https://github.com/johndansu/divhelp-accounts" class="proj-link">GitHub</a>): building an offline-first accounting PWA for a Lagos school in a TypeScript monorepo (NestJS, PostgreSQL, Drizzle, React, SQLite-WASM). Saves land on the office PC and sync when the connection returns, with clash-free receipt numbers, bank-statement reconciliation, role-based approvals, and append-only money records; tested with property-based (fast-check) and Playwright e2e suites in CI.</li>
+          <li><strong>OneTix</strong>: contributed fixes to a Nigerian event-ticketing platform and its organizer admin app (Nuxt 3, Vue, Pinia, Firebase) as part of a distributed team.</li>
+          <li>Built Django and React/TypeScript applications with authentication, data persistence, and REST API integration, owning the lifecycle from requirements through deployment and maintenance.</li>
         </ul>
       </div>
     </div>
@@ -151,9 +167,9 @@
       <div class="job-meta"><a href="https://baseline-prod.vercel.app/" class="proj-link">Live</a> &middot; <a href="https://github.com/johndansu/Baseline" class="proj-link">GitHub</a></div>
       <div class="job-body">
         <h3>Baseline &ndash; Release Readiness Gate</h3>
-        <p class="company">Go, CLI, PostgreSQL, Supabase, CI/CD, Sigstore</p>
+        <p class="company">Go, PostgreSQL, SQLite, OIDC/Supabase Auth, Docker, GitHub Actions, Sigstore</p>
         <ul>
-          <li>Built a CLI-first policy engine that turns release rules (secret leaks, CI coverage, rollback plans, deployment hygiene) into deterministic checks enforceable locally, in CI, and via a hosted dashboard.</li>
+          <li>Built a CLI-first policy engine that turns release rules (secret leaks, CI coverage, rollback plans, deployment hygiene) into deterministic checks enforceable locally, in CI, and via a hosted API + dashboard with audit history and CLI session approval; 350+ commits.</li>
         </ul>
       </div>
     </div>
@@ -161,9 +177,9 @@
       <div class="job-meta"><a href="https://job-hunter-kappa.vercel.app/" class="proj-link">Live</a> &middot; <a href="https://github.com/johndansu/JobHunter" class="proj-link">GitHub</a></div>
       <div class="job-body">
         <h3>JobHunter &ndash; All-in-One Job Search Platform</h3>
-        <p class="company">React, TypeScript, Node.js, Prisma, Puppeteer</p>
+        <p class="company">React, Next.js, TypeScript, Node.js, PostgreSQL, Drizzle, Prisma, Puppeteer</p>
         <ul>
-          <li>Built a full-stack platform aggregating 50+ job boards with AI-powered recommendations, job comparison, and JWT-based auth.</li>
+          <li>Built a full-stack platform aggregating 50+ job boards with recommendations, job comparison, and JWT auth; v2 adds CV parsing and job matching, tailored CVs, and applications sent from Gmail.</li>
         </ul>
       </div>
     </div>
@@ -171,9 +187,9 @@
       <div class="job-meta"><a href="https://useflint.vercel.app/" class="proj-link">Live</a> &middot; <a href="https://github.com/johndansu/Flint" class="proj-link">GitHub</a></div>
       <div class="job-body">
         <h3>Flint &ndash; The Senior Dev That Never Leaves</h3>
-        <p class="company">Node.js, CLI, Anthropic API, VS Code Extension, SQLite</p>
+        <p class="company">Go, TypeScript, Anthropic API, SQLite, VS Code Extension, GoReleaser</p>
         <ul>
-          <li>Built a background daemon that watches code and git activity, runs footgun detection across 72 stack-aware patterns, and surfaces observations via CLI and a VS Code/Cursor/Windsurf extension.</li>
+          <li>Built a Go daemon + CLI that watches code and git activity, runs footgun detection across 72 stack-aware patterns before any AI call, and surfaces observations in a TypeScript VS Code/Cursor/Windsurf extension; published on npm and Open VSX.</li>
         </ul>
       </div>
     </div>
@@ -197,26 +213,16 @@
         </ul>
       </div>
     </div>
-    <div class="job">
-      <div class="job-meta"><a href="https://thinkalchemist.vercel.app/" class="proj-link">Live</a> &middot; <a href="https://github.com/johndansu/thinkalchemist" class="proj-link">GitHub</a></div>
-      <div class="job-body">
-        <h3>Think Alchemist &ndash; Idea Transformation Engine</h3>
-        <p class="company">React, Vite, JavaScript</p>
-        <ul>
-          <li>Built a single-page tool that transforms free-form input into structured outputs (personas, timelines, stress tests) with auth and save/load.</li>
-        </ul>
-      </div>
-    </div>
   </section>
 
   <section class="keep-together">
     <div class="section-heading">Professional Summary</div>
     <p class="summary-text">
-      Software Engineer with 3+ years of continuous professional experience designing, developing, and maintaining
-      backend and full-stack applications. Strong background in Python, Django, React, and TypeScript, with hands-on
-      experience working independently, on contracts, and within structured organizations. Experienced in owning
-      features end-to-end and collaborating with distributed teams. Seeking mid-level backend or full-stack
-      roles in remote/global environments.
+      Software Engineer with 3+ years of continuous professional experience designing, building, and shipping
+      backend and full-stack products. Currently primary engineer on BillFixr, a US AI healthtech platform (Next.js,
+      TypeScript, Python/FastAPI, Supabase, Stripe). Works across Go, TypeScript, and Python: CLI tools and daemons,
+      offline-first apps, AI/OCR pipelines, and CI-enforced test suites. Experienced in owning products end-to-end
+      and collaborating with distributed teams. Seeking mid-level backend or full-stack roles in remote/global environments.
     </p>
   </section>
 
@@ -240,45 +246,48 @@
           <li>Python (Advanced)</li>
           <li>JavaScript (ES6+) (Advanced)</li>
           <li>TypeScript (Intermediate)</li>
+          <li>Go (Intermediate)</li>
           <li>SQL (Intermediate)</li>
           <li>Bash / Shell Scripting (Foundational)</li>
         </ul>
-        <h4 class="stacked">Databases</h4>
+        <h4 class="stacked">Databases &amp; Data</h4>
         <ul>
           <li>PostgreSQL, MySQL, SQLite</li>
+          <li>Supabase, Firebase / Firestore</li>
+          <li>Drizzle, Prisma, Django ORM</li>
         </ul>
       </div>
       <div class="skills-col">
         <h4>Backend Engineering</h4>
         <ul>
-          <li>Django, Django ORM</li>
+          <li>Node.js, NestJS, Express</li>
+          <li>FastAPI, Django</li>
+          <li>Go CLIs &amp; Background Daemons</li>
           <li>RESTful API Design &amp; Integration</li>
-          <li>Authentication &amp; Authorization</li>
-          <li>Background Tasks &amp; Automation</li>
-          <li>Secure Data Handling</li>
+          <li>Auth (JWT, OIDC, RBAC, Argon2, TOTP)</li>
+          <li>Payments &amp; Email (Stripe, Resend)</li>
         </ul>
         <h4 class="stacked">DevOps &amp; Tooling</h4>
         <ul>
-          <li>Git &amp; Version Control</li>
-          <li>Linux Environments</li>
-          <li>Deployment Support</li>
-          <li>CI/CD Fundamentals</li>
+          <li>Git, GitHub Actions CI/CD</li>
+          <li>Docker, Docker Compose</li>
+          <li>Vercel, Render, Linux</li>
+          <li>Turborepo / pnpm monorepos</li>
         </ul>
       </div>
       <div class="skills-col">
         <h4>Frontend Engineering</h4>
         <ul>
-          <li>React</li>
-          <li>TypeScript with React</li>
-          <li>HTML, CSS</li>
-          <li>Component-based UI Development</li>
+          <li>React, Next.js (App Router)</li>
+          <li>Vue 3, Nuxt 3, Pinia</li>
+          <li>Tailwind CSS, HTML, CSS</li>
+          <li>Offline-first PWAs (Workbox)</li>
         </ul>
-        <h4 class="stacked">Engineering Practices</h4>
+        <h4 class="stacked">AI &amp; Testing</h4>
         <ul>
-          <li>System Design (Foundational-Intermediate)</li>
-          <li>Code Refactoring &amp; Optimization</li>
-          <li>Debugging &amp; Production Support</li>
-          <li>Cross-functional &amp; Remote Collaboration</li>
+          <li>Anthropic &amp; OpenAI APIs, OCR pipelines</li>
+          <li>Vitest, Jest, pytest</li>
+          <li>Playwright E2E, property-based tests</li>
         </ul>
       </div>
     </div>
